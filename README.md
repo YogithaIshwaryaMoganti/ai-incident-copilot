@@ -1,5 +1,8 @@
 # AI Incident Response Copilot
 
+[![CI](https://github.com/YogithaIshwaryaMoganti/ai-incident-copilot/actions/workflows/ci.yml/badge.svg)](https://github.com/YogithaIshwaryaMoganti/ai-incident-copilot/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 A real, self-monitored Spring Boot service. It exposes real business endpoints, real
 Micrometer metrics, and real chaos-injection endpoints that cause genuine degradation. A
 scheduled monitor reads its own real metrics, detects real anomalies, and hands off to a
