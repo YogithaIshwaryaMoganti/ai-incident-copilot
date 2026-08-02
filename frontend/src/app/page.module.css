@@ -1,0 +1,280 @@
+.page {
+  --background: #f7f7f8;
+  --surface: #ffffff;
+  --border: #e5e5e8;
+  --text-primary: #17171a;
+  --text-secondary: #63636b;
+  --accent: #2b2bd6;
+  --accent-hover: #1f1fb0;
+  --danger: #d1273f;
+  --success: #3a8f5b;
+
+  display: flex;
+  min-height: 100vh;
+  justify-content: center;
+  font-family: var(--font-geist-sans);
+  background-color: var(--background);
+  color: var(--text-primary);
+}
+
+.main {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 860px;
+  padding: 64px 32px 96px;
+}
+
+.title {
+  font-size: 32px;
+  font-weight: 700;
+  letter-spacing: -0.6px;
+  margin: 0 0 8px;
+}
+
+.subtitle {
+  color: var(--text-secondary);
+  font-size: 16px;
+  line-height: 24px;
+  margin: 0 0 24px;
+  max-width: 640px;
+}
+
+.error {
+  margin-bottom: 16px;
+  padding: 12px 16px;
+  border-radius: 8px;
+  background: #fdecec;
+  color: #a3222e;
+  font-size: 14px;
+}
+
+.statusCard {
+  padding: 16px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  margin-bottom: 16px;
+  font-size: 13px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.statusRow {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  color: var(--text-secondary);
+}
+
+.chaosRow {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 32px;
+}
+
+.chaosButton {
+  padding: 10px 16px;
+  font-size: 13px;
+  font-weight: 600;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: #fff3e0;
+  color: #9a5b00;
+  cursor: pointer;
+}
+
+.chaosButton:hover:not(:disabled) {
+  border-color: #9a5b00;
+}
+
+.resetButton {
+  padding: 10px 16px;
+  font-size: 13px;
+  font-weight: 600;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text-primary);
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.sectionTitle {
+  font-size: 18px;
+  font-weight: 700;
+  margin: 0 0 12px;
+}
+
+.empty {
+  color: var(--text-secondary);
+  font-size: 14px;
+}
+
+.incidentList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.incidentCard {
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  overflow: hidden;
+}
+
+.incidentHeader {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 16px;
+  cursor: pointer;
+  flex-wrap: wrap;
+}
+
+.severityBadge {
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  padding: 2px 8px;
+  border-radius: 999px;
+}
+
+.category {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: #e8e8ee;
+  color: var(--text-secondary);
+}
+
+.rootCause {
+  font-weight: 600;
+  font-size: 14px;
+  flex: 1;
+}
+
+.statusTag {
+  font-size: 11px;
+  color: var(--text-secondary);
+}
+
+.incidentDetail {
+  padding: 0 16px 16px;
+  border-top: 1px solid var(--border);
+}
+
+.summary {
+  font-size: 14px;
+  line-height: 22px;
+  margin: 12px 0;
+}
+
+.traceLabel {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+  margin: 12px 0 6px;
+}
+
+.traceList {
+  margin: 0;
+  padding-left: 18px;
+  font-size: 13px;
+  line-height: 20px;
+  color: var(--text-primary);
+}
+
+.actionRow {
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px dashed var(--border);
+  font-size: 13px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.approvalButtons {
+  display: flex;
+  gap: 8px;
+}
+
+.approveButton {
+  padding: 8px 16px;
+  font-size: 13px;
+  font-weight: 600;
+  border-radius: 6px;
+  border: none;
+  background: var(--success);
+  color: #fff;
+  cursor: pointer;
+}
+
+.dismissButton {
+  padding: 8px 16px;
+  font-size: 13px;
+  font-weight: 600;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--text-secondary);
+  cursor: pointer;
+}
+
+.actionResult {
+  font-size: 12px;
+  font-style: italic;
+  color: var(--success);
+}
+
+.tokens {
+  margin-top: 10px;
+  font-size: 11px;
+  color: var(--text-secondary);
+}
+
+@media (prefers-color-scheme: dark) {
+  .page {
+    --background: #0d0d0f;
+    --surface: #17171a;
+    --border: #2a2a2e;
+    --text-primary: #f2f2f3;
+    --text-secondary: #9a9aa2;
+    --accent: #7d7dff;
+  }
+
+  .category {
+    background: #2a2a30;
+  }
+
+  .chaosButton {
+    background: #3a2a10;
+    color: #ffb84d;
+  }
+
+  .error {
+    background: #2a1418;
+    color: #ff8a94;
+  }
+}
+
+@media (max-width: 600px) {
+  .main {
+    padding: 40px 20px 64px;
+  }
+}

@@ -1,0 +1,15 @@
+server:
+  port: 8423
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,metrics,prometheus
+  metrics:
+    tags:
+      application: incident-copilot
+
+incident-copilot:
+  anthropic-api-key: ${ANTHROPIC_API_KEY:}
+  anthropic-model: claude-sonnet-4-5

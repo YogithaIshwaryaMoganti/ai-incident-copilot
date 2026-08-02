@@ -1,0 +1,8 @@
+[
+  {"id": "latency_moderate", "chaosType": "latency", "chaosValue": 250, "expectedCategory": "latency"},
+  {"id": "latency_severe", "chaosType": "latency", "chaosValue": 700, "expectedCategory": "latency"},
+  {"id": "error_moderate", "chaosType": "error_rate", "chaosValue": 0.4, "expectedCategory": "error_rate"},
+  {"id": "error_severe", "chaosType": "error_rate", "chaosValue": 0.9, "expectedCategory": "error_rate"},
+  {"id": "latency_borderline", "chaosType": "latency", "chaosValue": 120, "expectedCategory": "latency"},
+  {"id": "error_borderline", "chaosType": "error_rate", "chaosValue": 0.2, "expectedCategory": "error_rate"}
+]
